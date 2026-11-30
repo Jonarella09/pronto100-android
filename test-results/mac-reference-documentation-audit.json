@@ -1,0 +1,101 @@
+[
+  {
+    "pattern": "color-bars",
+    "mode": "1ColourYMCK",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 2602320,
+    "binary_bytes": 2601384,
+    "sha256": "1d59bea3b13adcf46d8f0d9d1e75843fcb53e74607f7d11cb6f18ec2ae56f00f",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "color-bars",
+    "mode": "0ColourYMC",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 1951890,
+    "binary_bytes": 1951038,
+    "sha256": "1506cc5632147f2966f9e09e90260b88d11c02e5889eda7e7c1029f412c97dec",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "color-bars",
+    "mode": "2MonoK",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 650718,
+    "binary_bytes": 650346,
+    "sha256": "42932dccf874d7cdcaa08ed1b418b4da9acf0936c54730e1dd1bbcfbd59f30ae",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "black-white",
+    "mode": "1ColourYMCK",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 650897,
+    "binary_bytes": 650346,
+    "sha256": "9878b01cc7172f3a04c80bf1d47ab3f82c7eb83add059331db48552c626dfb4c",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "black-white",
+    "mode": "0ColourYMC",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 1951890,
+    "binary_bytes": 1951038,
+    "sha256": "f323b12876708069edbaf2300e64b344b0c499bca3f0400fd3f927cc924688ad",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "black-white",
+    "mode": "2MonoK",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 650718,
+    "binary_bytes": 650346,
+    "sha256": "4343d16f079b05d647c6ed1aa7c6a4aec19a61df0c6d10f0b1b49966e63e8ae1",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "1ColourYMCK",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 2602320,
+    "binary_bytes": 2601384,
+    "sha256": "03a1da8ad4a8a8c49c55decc34bdb39f2abfc87adf69684aded92d17d57bcd9b",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "0ColourYMC",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 1951890,
+    "binary_bytes": 1951038,
+    "sha256": "398924a4e01a5674021b6e43b9b69627baf7f48beabf08864e417ae4fcacaa13",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "2MonoK",
+    "matches_installed_mac_driver": true,
+    "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+    "mac_crc32_valid": true,
+    "bytes": 650718,
+    "binary_bytes": 650346,
+    "sha256": "5133db881a9b0bfced6bba7a7e911cbc12ac9dfeaba331727eff391377d61ddb",
+    "crc32_valid": true
+  }
+]

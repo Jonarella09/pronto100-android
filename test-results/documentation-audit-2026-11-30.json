@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-30",
+  "runtime_source_baseline_commit": "0c919002841916a3c1855d796cb959c14a5f7e69",
+  "android_and_native_source_changed_in_audit": false,
+  "installed_mac_ppd_file_version": "1.5.0",
+  "bundled_linux_ppd_model_number": 131,
+  "installed_mac_ppd_model_number": 131,
+  "ppd_bytes_identical": false,
+  "mac_default_count": 30,
+  "linux_default_count": 30,
+  "default_maps_identical": true,
+  "matching_default_selections": {
+    "ColorSpace": "CMY",
+    "PageSize": "1XCR80",
+    "PageRegion": "1XCR80",
+    "ColorModel": "CMY",
+    "HighSpeed": "True",
+    "ImageableArea": "1XCR80",
+    "PaperDimension": "1XCR80",
+    "CFColourFormat": "1ColourYMCK",
+    "CFBlackResin": "0BlackResinK",
+    "CFOverCoat": "1PrintOvercoat",
+    "CFHoloKote": "1PrintHoloKote",
+    "CFHoloPatch": "0PrintNoHoloPatch",
+    "CFRotation": "0Rotation",
+    "CFOvercoatHole": "0Overcoat",
+    "CFHolokoteSlot": "0HolokoteSlot1",
+    "CFHolokoteRotation": "0HolokoteRotation",
+    "CFHolokoteXAdjust": "25CFHolokoteXAdjust",
+    "CFHolokoteYAdjust": "25CFHolokoteYAdjust",
+    "CFUsewithLaminate": "0UsewithLaminate",
+    "ColourCorrection": "6ColourCorrection",
+    "Sharpness": "2Sharpness",
+    "PrintheadPowerYMC": "50PrintheadPowerYMC",
+    "PrintheadPowerK": "50PrintheadPowerK",
+    "PrintheadPowerOvercoat": "50PrintheadPowerOvercoat",
+    "RewritablecardsEraseBeforePrint": "1EraseBefore",
+    "ErasePowerStart": "50ErasePowerStart",
+    "WritePower": "50WritePower",
+    "StatusPolling": "1StatusPolling",
+    "HighQualityYMC": "True",
+    "HighQualityResin": "False"
+  },
+  "bundled_ppd_sha256": "100d55a4089de0bab2eb4c56ec97ddb969eb727dcf9c5b33fe4be8d0fa6a701d",
+  "installed_mac_filter_sha256": "211bec943d918aee668c2932b13af9b52b714504966cdc6b737fbf7910849cf7",
+  "host_library_sha256": "bc3450ef7738e879e2d77d14dc7940354a6c48be35b514ff1c7a9941643cb4c9",
+  "mac_reference_ppd": "Magicard_Pronto_100.ppd",
+  "mac_reference_cases": 9,
+  "port_and_mac_crc_checked": true,
+  "comparison_exclusions": [
+    "XML time value",
+    "final four checksum bytes"
+  ],
+  "physical_job_submitted": false,
+  "phone_runtime_tested_during_audit": false,
+  "network_route_implemented_or_demonstrated": false,
+  "manufacturer_geometry_discrepancy": {
+    "document": "Pronto100 User Guide 1.05",
+    "page_4_pixels": [
+      1016,
+      642
+    ],
+    "page_23_pixels": [
+      1013,
+      642
+    ],
+    "implementation_landscape_pixels": [
+      1013,
+      642
+    ],
+    "physical_edge_coverage_measured": false
+  }
+}

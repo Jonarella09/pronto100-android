@@ -49,7 +49,9 @@ Website/app → Android print PDF → CR80 raster → JNI/native encoder → USB
 
 The native encoder adapts Magicard's **Linux driver 1.5.0**, whose raster filter is GPL-2.0-or-later. Its color conversion and printer-ready RP2 encoding run on Android. New Android code supplies PrintService integration, PDF rendering, preferences and USB transport. This is a port of a user-space driver component, not a Mac/Windows binary or a kernel driver.
 
-CR80 is advertised from the PPD as 2.125 × 3.375 inches, 300 dpi, simplex, with no extra margins. The encoder accepts a fixed 642 × 1013 portrait raster; the standalone 1013 × 642 landscape preview is rotated before conversion. The output has an RP2 XML header, image planes and a CRC-32/BZIP2 checksum.
+CR80 is advertised from the PPD as 2.125 × 3.375 inches, 300 dpi, simplex, with no extra margins. The encoder accepts a fixed 642 × 1013 portrait raster; the standalone 1013 × 642 landscape preview is rotated before conversion. The output has an RP2 XML header, image planes and a CRC-32/BZIP2 checksum. This geometry follows the ported 1.5.0 code and the Mac filter comparisons; physical edge coverage has not been measured. The manufacturer manual gives conflicting pixel dimensions, recorded in the [development notes](docs/DEVELOPMENT.md#card-geometry-and-an-unresolved-documentation-discrepancy).
+
+The [development notes](docs/DEVELOPMENT.md) explain how the Linux source, installed Mac PPD/filter, CUPS fixtures and Pixel checks were used together, including what the comparisons do and do not establish.
 
 The APK has **no Internet permission** and no network transport. Jobs travel locally over USB. Android's general print-service warning about possible servers does not describe a server used by this app. Temporary job files are private app cache files; successful cleanup removes them, while crashes can leave cache data until Android or the app clears it.
 
@@ -57,14 +59,15 @@ The APK has **no Internet permission** and no network transport. Jobs travel loc
 
 Only Pronto 100 is supported. Multiple printers, duplex, magnetic encoding, firmware updates, arbitrary CUPS options and status-confirmed physical completion are outside the current implementation. “Sent” means USB transfer completed, not that a finished card was observed. An uncertain failure is not automatically retried, to avoid duplicate cards.
 
-Wi-Fi requires a separate USB-host bridge and new Android transport code. No bridge firmware is included. See [bridge options](docs/BRIDGING.md).
+Networking is experimental research, with no working integration demonstrated by this project. Potential routes include the printer's documented Ethernet interface, an Ethernet-to-Wi-Fi client bridge, or a USB-host relay. The current APK implements none of them. See [possible network integrations and open questions](docs/BRIDGING.md).
 
 ## Build, license and contributing
 
 - [Build instructions](docs/BUILD.md)
 - [Architecture](docs/ARCHITECTURE.md)
+- [Development method and technical evidence](docs/DEVELOPMENT.md)
 - [Validation and known limits](docs/TESTING.md)
-- [License audit, sharing and commercial use](docs/LICENSING.md)
+- [License, provenance and sharing](docs/LICENSING.md)
 - [Upstream source and modifications](UPSTREAM.txt)
 - [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 

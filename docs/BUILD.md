@@ -50,6 +50,8 @@ python3 tools/validate.py \
 
 The reference test requires the installed Magicard 1.5.0 Mac filter at /usr/libexec/cups/filter/rastertoultra and CUPS headers/libraries. It compares nine generated fixtures and never submits a printer job.
 
+By default both encoders use the bundled Linux PPD. To use the installed Mac queue's PPD for the Mac reference, add --mac-ppd /etc/cups/ppd/Magicard_Pronto_100.ppd (substitute the actual queue filename). The checker validates each stream's length/dimensions/CRC, then compares bytes excluding the time value and checksum. This tests the conversion filters directly, rather than the full Mac or Android print pipeline. See [DEVELOPMENT.md](DEVELOPMENT.md).
+
 ## Android instrumentation
 
 ```sh

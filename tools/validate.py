@@ -3,9 +3,10 @@
 Run: python3 tools/validate.py --library /path/libpronto.dylib --work /path/test-dir
 """
 import argparse,ctypes,os,pathlib,re,struct,subprocess,json,hashlib
-p=argparse.ArgumentParser();p.add_argument('--library',required=True);p.add_argument('--work',required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--library',required=True);p.add_argument('--work',required=True);p.add_argument('--mac-ppd',help='PPD for the installed Mac filter; defaults to the bundled Linux PPD');a=p.parse_args()
 root=pathlib.Path(__file__).resolve().parents[1];work=pathlib.Path(a.work).resolve();work.mkdir(parents=True,exist_ok=True)
 ppd=root/'app/src/main/assets/pronto100.ppd'
+mac_ppd=pathlib.Path(a.mac_ppd).resolve() if a.mac_ppd else ppd
 fixture=work/'write-cups'
 known_sdk=pathlib.Path('/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk')
 sdk_flags=['-isysroot',str(known_sdk)] if known_sdk.exists() else []
@@ -51,14 +52,15 @@ for pattern in ['color-bars','black-white','asymmetric-gradient']:
         if mode=='2MonoK':opts+=' CFOverCoat=0PrintNoOvercoat CFHoloKote=0PrintNoHoloKote'
         port=work/(pattern+'-'+mode+'-port.prn');mac=work/(pattern+'-'+mode+'-mac.prn')
         rc=lib.pronto_encode(*[str(v).encode() for v in [ppd,rgb,port,opts]]);assert rc==0,rc
-        env=os.environ.copy();env['PPD']=str(ppd)
+        env=os.environ.copy();env['PPD']=str(mac_ppd)
         with mac.open('wb') as out, (work/(pattern+'-'+mode+'-mac.log')).open('wb') as log:subprocess.run(['/usr/libexec/cups/filter/rastertoultra','1','android','Pronto100 card','1',opts,str(raster)],env=env,stdout=out,stderr=log,check=True)
         actual=port.read_bytes();expected=mac.read_bytes()
         info=describe(actual)
+        mac_info=describe(expected)
         same=normalized(actual)==normalized(expected)
         if not same:
             n1,n2=normalized(actual),normalized(expected)
             differences=[i for i,(x,y) in enumerate(zip(n1,n2)) if x!=y]
             raise AssertionError((pattern,mode,len(n1),len(n2),differences[:30],n1[:800],n2[:800]))
-        report.append({'pattern':pattern,'mode':mode,'matches_installed_mac_driver':True,**info});print(pattern,mode,info['bytes'],'MATCH')
+        report.append({'pattern':pattern,'mode':mode,'matches_installed_mac_driver':True,'mac_reference_ppd':mac_ppd.name,'mac_crc32_valid':mac_info['crc32_valid'],**info});print(pattern,mode,info['bytes'],'MATCH')
 (work/'validation.json').write_text(json.dumps(report,indent=2)+'\n');print('PASS:',len(report),'reference comparisons')

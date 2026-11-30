@@ -22,3 +22,9 @@ redirects vendor output to a job file and provides the time.h declaration.
 Vendor main is renamed at compile time and invoked under a mutex.
 The native/shim directory implements only the PPD/raster entry points needed
 for one fixed Pronto100 CR80 image. It is not a complete CUPS implementation.
+
+The installed Mac raster filter and queue PPD were also used as development
+references, not as Android runtime components. The comparison uses synthetic
+CUPS fixtures and normalizes time/checksum differences; it is not a capture
+of a complete Mac spooler/physical-printer job. See docs/DEVELOPMENT.md and
+docs/TESTING.md for the method, technical details and limits.
