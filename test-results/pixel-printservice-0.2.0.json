@@ -1,0 +1,19 @@
+{
+  "canvas": "1013x642",
+  "image_to_prn": "passed",
+  "mac_defaults": "passed",
+  "page_selection": "passed",
+  "pdf_first_page_import": "passed",
+  "png_import": "passed",
+  "print_service_capabilities": "passed",
+  "print_service_pdf_rendering": "passed",
+  "print_service_registration": "passed",
+  "result": "PASS",
+  "app_version": "0.2.0",
+  "device": "Pixel 10 Pro XL",
+  "android_printing_service": "On",
+  "system_print_destination_list": "Pronto 100 (USB) observed",
+  "status_during_mac_connection": "unavailable; printer not attached to phone",
+  "physical_usb_job_submission": "not tested",
+  "network_transport": "not implemented; USB only"
+}

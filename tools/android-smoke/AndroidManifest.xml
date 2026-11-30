@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.pronto.tests">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <application android:label="Pronto import smoke tests">
+    <provider android:name="dev.pronto.tests.FixtureProvider" android:authorities="dev.pronto.tests.fixtures" android:exported="true"/>
+    <activity android:name="dev.pronto.tests.PrintPreviewActivity" android:exported="true" android:theme="@android:style/Theme.Material.Light.NoActionBar"/>
+  </application>
+  <instrumentation android:name="dev.pronto.tests.SmokeInstrumentation" android:targetPackage="dev.pronto.android"/>
+</manifest>

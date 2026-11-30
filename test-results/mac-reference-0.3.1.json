@@ -1,0 +1,83 @@
+[
+  {
+    "pattern": "color-bars",
+    "mode": "1ColourYMCK",
+    "matches_installed_mac_driver": true,
+    "bytes": 2602320,
+    "binary_bytes": 2601384,
+    "sha256": "661477d2c21125ca2fda99582f821d73e9e4f42ac48180189094e1ab45ebef03",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "color-bars",
+    "mode": "0ColourYMC",
+    "matches_installed_mac_driver": true,
+    "bytes": 1951890,
+    "binary_bytes": 1951038,
+    "sha256": "54a609a985222e60c238c23a41c8aaef0b9a690e622f4bd9f584d553b601467b",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "color-bars",
+    "mode": "2MonoK",
+    "matches_installed_mac_driver": true,
+    "bytes": 650718,
+    "binary_bytes": 650346,
+    "sha256": "7d3512f9f9341d29822a63cb9266b04115b0be33e213bb8787b2988b75ec5487",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "black-white",
+    "mode": "1ColourYMCK",
+    "matches_installed_mac_driver": true,
+    "bytes": 650897,
+    "binary_bytes": 650346,
+    "sha256": "e1f6ca4727ea3fe6f9531dc955471daad55b2323dad61b2a6664faad70b9d425",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "black-white",
+    "mode": "0ColourYMC",
+    "matches_installed_mac_driver": true,
+    "bytes": 1951890,
+    "binary_bytes": 1951038,
+    "sha256": "79f028a411265fb8e89e991e9f8e21c59f6685ba578246df1389338d49ba970c",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "black-white",
+    "mode": "2MonoK",
+    "matches_installed_mac_driver": true,
+    "bytes": 650718,
+    "binary_bytes": 650346,
+    "sha256": "562baf7a135591cc625fa228cad74a8c555e3e52a3a1923583f9dc99a773b931",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "1ColourYMCK",
+    "matches_installed_mac_driver": true,
+    "bytes": 2602320,
+    "binary_bytes": 2601384,
+    "sha256": "d55203b6cd374cced288dac9a63231844aa1b259aa0ccd0309fe8e59c866db21",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "0ColourYMC",
+    "matches_installed_mac_driver": true,
+    "bytes": 1951890,
+    "binary_bytes": 1951038,
+    "sha256": "67b3f0ac5e7c2d78a0238761e007beef1f5546060c208620efe60eecf2139ff2",
+    "crc32_valid": true
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "2MonoK",
+    "matches_installed_mac_driver": true,
+    "bytes": 650718,
+    "binary_bytes": 650346,
+    "sha256": "985857084589f450f7d418f6a825cd8d7f02a6437723ba3b73214969a84d6820",
+    "crc32_valid": true
+  }
+]

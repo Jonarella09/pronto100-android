@@ -1,0 +1,29 @@
+# Changelog
+
+## 0.3.1 — local review, 2026-11-30
+
+- Add an offline Licenses and source screen from the main and print-settings screens.
+- Add dated notices to the three adapted vendor files while preserving upstream copyright text.
+- Document license provenance, commercial use, defaults, architecture, testing limits and bridge options.
+- Make SDK/JDK paths configurable, add Linux NDK host selection, keep signing passwords in environment variables, and support explicit output/signing-key paths.
+- Remove local source directory prefixes from compiled native diagnostics.
+- Add source provenance, source packaging and APK inspection tools.
+
+No phone runtime test or public publication is claimed for this review.
+
+## 0.3.0 — 2026-11-30
+
+- Package ARM64, ARM32, x86 and x86_64 in one APK.
+- Use fixed-width timestamp assignments across native targets.
+- Validate nine Mac-reference conversions and inspect all ABI libraries.
+
+## 0.2.0 — 2026-11-30
+
+- Integrate Pronto 100 into Android's system print menu.
+- Render selected PDF pages/copies and share print defaults with the standalone app.
+- Validate Android service registration, capabilities and rendering on a Pixel.
+
+## 0.1.0 — 2026-11-30
+
+- Initial Android native raster conversion, image/PDF preparation and direct USB path.
+- Compare generated jobs with the installed Mac driver.

@@ -1,3 +1,4 @@
+/* Modified 2026-11-30 for Pronto Direct: store the timestamp through a fixed-width assignment; upstream copyright and GPL notices retained. */
 /*
  * Magicard Ltd
  *
@@ -2854,7 +2855,7 @@ void OutputHelixHeaderCommand(PDEVDATA            pdev,
     }
 
     jobHeader.version = COMMS_VERSION;
-    time((time_t *)&jobHeader.timestamp);
+    jobHeader.timestamp = (int32_t)time(NULL); /* Android: fixed-width timestamp. */
     myWrite((char *)&jobHeader, sizeof(HDR_JOB));
 
     // now send a CardOptions struct

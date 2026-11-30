@@ -1,0 +1,28 @@
+Pronto Direct 0.3.1
+License: GNU General Public License, version 2 or (at your option) any later version.
+
+Includes and adapts the Magicard Ltd Linux CUPS driver 1.5.0.
+rastertoultra.c: Copyright (C) 2019 Magicard Ltd.
+cmdtoultra.c: Copyright (C) 2018 Magicard Ltd.
+Supporting source retains its Magicard Ltd and Ultra Electronics Ltd notices.
+Upstream source and modification details: UPSTREAM.txt and docs/LICENSING.md.
+
+The Android integration, native adapter, build tools and documentation are
+provided under GPL-2.0-or-later. Upstream copyrights are not transferred.
+
+You may copy, modify and redistribute this program under that license.
+It is distributed WITHOUT ANY WARRANTY, including implied warranties of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See COPYING.
+
+When distributing an APK, include its complete corresponding source and the
+license. This review build's matching source is
+Pronto-Direct-0.3.1-source-review.zip, supplied alongside the APK.
+The licenses and this notice can be viewed from the app's
+"Licenses and source" screen without network access.
+
+Official upstream source:
+https://storage.googleapis.com/public_drivers/linux/1.5.0/magicard_ltd-linux_driver-1.5.0.tar.gz
+
+This is an unofficial community project. Magicard, Pronto and HoloKote names
+identify compatibility and upstream technology; no endorsement or trademark
+license is claimed. No Magicard logo is bundled.

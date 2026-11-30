@@ -1,0 +1,54 @@
+{
+  "app_version": "0.3.1",
+  "apk_sha256": "4f0c15a16f34e3f46fb2258af091f3adac047f80178623b7162ef911af034e60",
+  "signature_verified": true,
+  "zip_alignment_checked": true,
+  "internet_permission": false,
+  "runtime_tested_this_release": false,
+  "native_libraries": [
+    {
+      "abi": "arm64-v8a",
+      "machine": "AArch64",
+      "library_sha256": "12e716f38663cb4068f082616302d222d595ef340f4e8a34b3493940819fa845",
+      "minimum_load_alignment": 16384,
+      "jni_entry_exported": true
+    },
+    {
+      "abi": "armeabi-v7a",
+      "machine": "ARM",
+      "library_sha256": "48aaffec7ede0715fd87540bab2a92843d70c571695942527148b0a38426c017",
+      "minimum_load_alignment": 16384,
+      "jni_entry_exported": true
+    },
+    {
+      "abi": "x86",
+      "machine": "Intel 80386",
+      "library_sha256": "fbbc8ba6e5196b8ce023f77c1d483d02e81552795bad8af238fd1d43646e8078",
+      "minimum_load_alignment": 16384,
+      "jni_entry_exported": true
+    },
+    {
+      "abi": "x86_64",
+      "machine": "Advanced Micro Devices X86-64",
+      "library_sha256": "811cfe4901ab3942426a02019bf96a3975ef4b7e7f22f2c55d12e4a3c3d0d930",
+      "minimum_load_alignment": 16384,
+      "jni_entry_exported": true
+    }
+  ],
+  "date": "2026-11-30",
+  "build_host": "macOS",
+  "compile_platform": "android-37.0",
+  "build_tools": "36.0.0",
+  "ndk": "r28c",
+  "jdk": "25.0.4",
+  "min_sdk": 26,
+  "target_sdk": 35,
+  "mac_reference_tests": 9,
+  "same_signing_certificate_as_0_3_0": true,
+  "android_smoke_apk_compiled": true,
+  "physical_job_submitted": false,
+  "phone_runtime_tested_this_release": false,
+  "linux_and_api35_build_executed": false,
+  "github_workflow_executed": false,
+  "upstream_audit": "49 files, three documented adaptations and exact PPD passed"
+}

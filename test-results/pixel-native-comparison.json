@@ -1,0 +1,56 @@
+[
+  {
+    "pattern": "color-bars",
+    "mode": "1ColourYMCK",
+    "pixel_matches_mac_driver": true,
+    "bytes": 2602320
+  },
+  {
+    "pattern": "color-bars",
+    "mode": "0ColourYMC",
+    "pixel_matches_mac_driver": true,
+    "bytes": 1951890
+  },
+  {
+    "pattern": "color-bars",
+    "mode": "2MonoK",
+    "pixel_matches_mac_driver": true,
+    "bytes": 650718
+  },
+  {
+    "pattern": "black-white",
+    "mode": "1ColourYMCK",
+    "pixel_matches_mac_driver": true,
+    "bytes": 650897
+  },
+  {
+    "pattern": "black-white",
+    "mode": "0ColourYMC",
+    "pixel_matches_mac_driver": true,
+    "bytes": 1951890
+  },
+  {
+    "pattern": "black-white",
+    "mode": "2MonoK",
+    "pixel_matches_mac_driver": true,
+    "bytes": 650718
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "1ColourYMCK",
+    "pixel_matches_mac_driver": true,
+    "bytes": 2602320
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "0ColourYMC",
+    "pixel_matches_mac_driver": true,
+    "bytes": 1951890
+  },
+  {
+    "pattern": "asymmetric-gradient",
+    "mode": "2MonoK",
+    "pixel_matches_mac_driver": true,
+    "bytes": 650718
+  }
+]

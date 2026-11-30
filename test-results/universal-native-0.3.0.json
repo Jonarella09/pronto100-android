@@ -1,0 +1,34 @@
+[
+  {
+    "abi": "arm64-v8a",
+    "library_sha256": "5338d38910f360c9ae753beb9f6b150429c81cc725a7c39fb851be3335569a5b",
+    "jni_entry_exported": true,
+    "minimum_load_alignment": 16384,
+    "compiled_and_linked": true,
+    "runtime_tested_this_release": false
+  },
+  {
+    "abi": "armeabi-v7a",
+    "library_sha256": "f2d160f55e193db14060e1a3582875d8c0fe9ec8f02ee35755dec0e0af231551",
+    "jni_entry_exported": true,
+    "minimum_load_alignment": 16384,
+    "compiled_and_linked": true,
+    "runtime_tested_this_release": false
+  },
+  {
+    "abi": "x86",
+    "library_sha256": "ba8a3e3cbc66e8c9d503218844c6036d97d65333105190968da87245667d0eca",
+    "jni_entry_exported": true,
+    "minimum_load_alignment": 16384,
+    "compiled_and_linked": true,
+    "runtime_tested_this_release": false
+  },
+  {
+    "abi": "x86_64",
+    "library_sha256": "74d5175d28fce7a4adbc4d4ab2c833ba4a6b0e24314f183dbc3aec95c90f3d37",
+    "jni_entry_exported": true,
+    "minimum_load_alignment": 16384,
+    "compiled_and_linked": true,
+    "runtime_tested_this_release": false
+  }
+]

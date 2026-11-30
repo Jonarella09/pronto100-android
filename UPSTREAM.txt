@@ -1,0 +1,24 @@
+Official Magicard Linux driver 1.5.0
+Source URL: https://storage.googleapis.com/public_drivers/linux/1.5.0/magicard_ltd-linux_driver-1.5.0.tar.gz
+Archive SHA-256: e713162504fd3638030bee4b3c0212bb6696b5a9ea491b3bc69d73aff298f695
+Retrieved: 2026-11-30
+
+The native/vendor directory contains upstream C source and headers.
+The debug_utils.h default DEBUG definition was replaced with an opt-in comment
+to avoid logging card payloads and to disable verbose binary debug output.
+Upstream src/query (a prebuilt executable) was excluded; it is not used.
+The bundled Pronto100 PPD is from the same Linux source package.
+The timestamp assignments in rastertoultra.c and commandmb1.c store the
+return value of time(NULL) into the 32-bit timestamp field, avoiding a
+time_t pointer alias that differs across 32-bit and 64-bit targets.
+The three adapted files also carry dated change notices (2026-11-30).
+All other native/vendor source bytes remain from that source package.
+See docs/LICENSING.md for the license audit basis and tools/verify_upstream.py
+for byte-level provenance verification.
+
+The Android build uses -fwrapv to preserve the signed integer wraparound
+expected by upstream monochrome dithering. The native/output.h forced include
+redirects vendor output to a job file and provides the time.h declaration.
+Vendor main is renamed at compile time and invoked under a mutex.
+The native/shim directory implements only the PPD/raster entry points needed
+for one fixed Pronto100 CR80 image. It is not a complete CUPS implementation.

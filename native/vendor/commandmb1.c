@@ -1,3 +1,4 @@
+/* Modified 2026-11-30 for Pronto Direct: store the timestamp through a fixed-width assignment; upstream copyright notices retained. */
 
 
 #include "cmddefs.h"
@@ -794,7 +795,7 @@ void OutputPro360HeaderCommand(PDEVDATA            pdev,
             pdev->epjobSize +
                     rp2mag_total_encoded_as_bytes(&psettings->rp2mag));
     myWritecs(pdev, temp_string, 0, indentlevel);
-    time((time_t *)&jobHeader.timestamp);
+    jobHeader.timestamp = (int32_t)time(NULL); /* Android: fixed-width timestamp. */
     sprintf(temp_string, "<time>%u</time>\n", jobHeader.timestamp);
     myWritecs(pdev, temp_string, 0, indentlevel);
 

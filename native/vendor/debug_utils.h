@@ -1,7 +1,8 @@
+/* Modified 2026-11-30 for Pronto Direct: verbose debug logging is opt-in so card payloads are not logged. */
 #ifndef _DEBUG_UTILS
 #define _DEBUG_UTILS
 #include <stdio.h>
-#define DEBUG
+/* Android port: opt-in debug logging; card payloads must not be logged. */
 #ifdef DEBUG
 #define PRINT_DEBUG 1
 #else

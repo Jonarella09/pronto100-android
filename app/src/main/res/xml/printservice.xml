@@ -1,0 +1,4 @@
+<print-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:vendor="Pronto Direct"
+    android:settingsActivity="dev.pronto.android.PrintSettingsActivity"
+    android:addPrintersActivity="dev.pronto.android.PrintSettingsActivity"/>

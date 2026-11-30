@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "device": "Pixel 10 Pro XL",
+  "android_release": "16",
+  "process_page_size": 4096,
+  "native_elf_segment_alignment": 16384,
+  "png_import": "passed",
+  "pdf_first_page_import": "passed",
+  "image_to_native_prn": "passed",
+  "canvas": "1013x642",
+  "system_document_picker_export": "passed",
+  "export_bytes": 2602320,
+  "usb_transfer_to_printer": "not tested; printer unavailable",
+  "physical_card_output": "not tested; printer unavailable"
+}

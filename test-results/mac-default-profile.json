@@ -1,0 +1,11 @@
+{
+  "queue": "Magicard_Pronto_100",
+  "source": "/etc/cups/ppd/Magicard_Pronto_100.ppd",
+  "PageSize": "1XCR80",
+  "CFColourFormat": "1ColourYMCK",
+  "CFBlackResin": "0BlackResinK",
+  "CFOverCoat": "1PrintOvercoat",
+  "CFHoloKote": "1PrintHoloKote",
+  "CFHolokoteSlot": "0HolokoteSlot1",
+  "CFHoloPatch": "0PrintNoHoloPatch"
+}
