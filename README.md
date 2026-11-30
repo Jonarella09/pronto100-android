@@ -4,7 +4,13 @@ Android USB printing for the **Magicard Pronto 100**. Enable its Android print s
 
 This is an unofficial community project maintained by [Jonalbert Estrella V.](https://github.com/Jonarella09). Magicard has not endorsed or certified it.
 
-**Status:** experimental. Version 0.2.0 was exercised on a Pixel 10 Pro XL running Android 16; the maintainer subsequently reported successful use. Version 0.3.0 added four native architectures. Version 0.3.1 is a review build with accessible license notices and more portable build tooling. Other phones and physical output quality still need validation. See [test evidence and limits](docs/TESTING.md).
+**Status:** experimental. Version 0.2.0 was exercised on a Pixel 10 Pro XL running Android 16; the maintainer subsequently reported successful use. Version 0.3.0 added four native architectures. Version 0.3.1 is an experimental prerelease with accessible license notices and more portable build tooling. Other phones and physical output quality still need validation. See [test evidence and limits](docs/TESTING.md).
+
+## Download
+
+**[Download the v0.3.1 universal APK](https://github.com/Jonarella09/pronto100-android/releases/download/v0.3.1/Pronto-Direct-0.3.1-universal.apk)** to install the app on an Android phone. It is an experimental prerelease, not a device-certified stable release.
+
+The [v0.3.1 release page](https://github.com/Jonarella09/pronto100-android/releases/tag/v0.3.1) contains installation notes, the matching complete source ZIP, license/attribution files and SHA-256 checksums. The source ZIP is for development and redistribution; it is not the Android installer. GitHub Packages is not used.
 
 ## Requirements
 
@@ -16,7 +22,7 @@ The app is not tied to a Pixel model. A universal APK includes arm64-v8a, armeab
 
 ## Install and print
 
-1. Install the APK from the distribution package. Keep the matching source ZIP and license with it when sharing.
+1. Download and install the APK from the release page. Keep the matching source ZIP and license with it when sharing.
 2. In Android Settings, search for **Printing** and enable **Pronto 100 USB**. Menu names vary by manufacturer.
 3. Connect the powered printer directly to the phone and allow USB access.
 4. In the browser or another app, choose **Print**, then **Pronto 100 (USB)**.

@@ -9,7 +9,7 @@
 - Allow the Mac reference checker to use the installed queue PPD and validate CRC/length/dimensions on both streams.
 - Preserve the existing Android/native implementation and historical 0.3.1 binary evidence.
 
-## 0.3.1 — local review, 2026-11-30
+## 0.3.1 — experimental prerelease, 2026-11-30
 
 - Add an offline Licenses and source screen from the main and print-settings screens.
 - Add dated notices to the three adapted vendor files while preserving upstream copyright text.
@@ -18,7 +18,7 @@
 - Remove local source directory prefixes from compiled native diagnostics.
 - Add source provenance, source packaging and APK inspection tools.
 
-No phone runtime test or public publication is claimed for this review.
+Published as an experimental prerelease with the universal APK, matching source and licenses. No phone runtime test or physical job submission was performed for this revision; prior device evidence is described in docs/TESTING.md.
 
 ## 0.3.0 — 2026-11-30
 
